@@ -104,7 +104,7 @@ def main():
             print("Please enter at least one interest.")
             continue
 
-        # Normalize user input into a clean set of lowercase tags
+
         user_tags = {tag.strip().lower() for tag in raw_input_text.split(",") if tag.strip()}
 
         results = get_recommendations(user_tags, CATALOG, top_n=5)
